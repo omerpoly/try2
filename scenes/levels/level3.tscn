@@ -1,0 +1,317 @@
+[gd_scene format=4 uid="uid://bgks5oy5518ea"]
+
+[ext_resource type="Texture2D" uid="uid://bdco54k4u0w78" path="res://essets/images/background/Yellow.png" id="1_frjko"]
+[ext_resource type="Texture2D" uid="uid://ceovrcv2ln8xl" path="res://essets/images/tilemap/Terrain (16x16).png" id="2_f7rt6"]
+[ext_resource type="PackedScene" uid="uid://cf522ub1b7gw8" path="res://scenes/player.tscn" id="3_8w0pe"]
+[ext_resource type="PackedScene" uid="uid://ncjglkcmjhgn" path="res://scenes/apple.tscn" id="4_7eb4w"]
+[ext_resource type="Texture2D" uid="uid://s6s2mjualmqy" path="res://essets/images/tilemap/Checkpoint (Flag Idle)(64x64).png" id="5_hadiw"]
+[ext_resource type="PackedScene" uid="uid://j8f70mk15p4w" path="res://scenes/moving_platform.tscn" id="6_72x3h"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wf7wf"]
+texture = ExtResource("2_f7rt6")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+6:0/0 = 0
+6:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:0/0 = 0
+7:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:0/0 = 0
+8:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:0/0 = 0
+10:0/0 = 0
+12:0/0 = 0
+13:0/0 = 0
+14:0/0 = 0
+15:0/0 = 0
+17:0/0 = 0
+18:0/0 = 0
+19:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+6:1/0 = 0
+6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:1/0 = 0
+7:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:1/0 = 0
+8:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:1/0 = 0
+10:1/0 = 0
+12:1/0 = 0
+13:1/0 = 0
+14:1/0 = 0
+15:1/0 = 0
+17:1/0 = 0
+18:1/0 = 0
+19:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+6:2/0 = 0
+6:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:2/0 = 0
+7:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:2/0 = 0
+8:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:2/0 = 0
+14:2/0 = 0
+15:2/0 = 0
+17:2/0 = 0
+18:2/0 = 0
+19:2/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+12:4/0 = 0
+13:4/0 = 0
+14:4/0 = 0
+15:4/0 = 0
+17:4/0 = 0
+18:4/0 = 0
+19:4/0 = 0
+20:4/0 = 0
+21:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+12:5/0 = 0
+13:5/0 = 0
+14:5/0 = 0
+15:5/0 = 0
+17:5/0 = 0
+18:5/0 = 0
+19:5/0 = 0
+20:5/0 = 0
+21:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+13:6/0 = 0
+14:6/0 = 0
+15:6/0 = 0
+17:6/0 = 0
+18:6/0 = 0
+19:6/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+9:8/0 = 0
+10:8/0 = 0
+12:8/0 = 0
+13:8/0 = 0
+14:8/0 = 0
+15:8/0 = 0
+17:8/0 = 0
+18:8/0 = 0
+19:8/0 = 0
+20:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+8:9/0 = 0
+9:9/0 = 0
+10:9/0 = 0
+12:9/0 = 0
+13:9/0 = 0
+14:9/0 = 0
+15:9/0 = 0
+17:9/0 = 0
+18:9/0 = 0
+19:9/0 = 0
+20:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+6:10/0 = 0
+7:10/0 = 0
+8:10/0 = 0
+13:10/0 = 0
+14:10/0 = 0
+15:10/0 = 0
+18:10/0 = 0
+19:10/0 = 0
+20:10/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_fjrip"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_wf7wf")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ejswk"]
+atlas = ExtResource("5_hadiw")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bbk5w"]
+atlas = ExtResource("5_hadiw")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_conm7"]
+atlas = ExtResource("5_hadiw")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d3jkd"]
+atlas = ExtResource("5_hadiw")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u3awl"]
+atlas = ExtResource("5_hadiw")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2ku1j"]
+atlas = ExtResource("5_hadiw")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f31uk"]
+atlas = ExtResource("5_hadiw")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gnai3"]
+atlas = ExtResource("5_hadiw")
+region = Rect2(448, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i8kv5"]
+atlas = ExtResource("5_hadiw")
+region = Rect2(512, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dxn3v"]
+atlas = ExtResource("5_hadiw")
+region = Rect2(576, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_14jow"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ejswk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bbk5w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_conm7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d3jkd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u3awl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2ku1j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f31uk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gnai3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i8kv5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dxn3v")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 20.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6sh32"]
+size = Vector2(34.33332, 47)
+
+[node name="levelroot" type="Node2D" unique_id=1983114458]
+scale = Vector2(3, 3)
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1582203528]
+texture_filter = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -468.0
+offset_top = 1.333333
+offset_right = 2.0
+offset_bottom = 239.66667
+grow_horizontal = 0
+grow_vertical = 0
+texture = ExtResource("1_frjko")
+stretch_mode = 1
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1854427179]
+texture_filter = 1
+tile_map_data = PackedByteArray("AAAAAAAAAAAIAAIAAAAAAAEAAAAIAAIAAAAAAAIAAAAIAAIAAAAAAAMAAAAIAAIAAAAAAAQAAAAIAAIAAAAAAAUAAAAIAAIAAAAAAAYAAAAIAAIAAAAAAAcAAAAIAAIAAAAAAAgAAAAIAAIAAAAAAAkAAAAIAAIAAAAAAAoAAAAIAAIAAAAAAAsAAAAIAAIAAAAAAAwAAAAIAAIAAAAAAA0AAAAIAAIAAAAAAA4AAAAIAAIAAAABAA4AAAAIAAIAAAACAA4AAAAIAAIAAAADAA4AAAAIAAIAAAAEAA4AAAAIAAIAAAAZAA4AAAAIAAIAAAAZAA0AAAAIAAIAAAAZAAwAAAAIAAIAAAAZAAsAAAAIAAIAAAAZAAoAAAAIAAIAAAAZAAkAAAAIAAIAAAAZAAgAAAAIAAIAAAAZAAcAAAAIAAIAAAAZAAYAAAAIAAIAAAAZAAUAAAAIAAIAAAAZAAEAAAAIAAIAAAAZAAAAAAAIAAIAAAAYAAAAAAAIAAIAAAAXAAAAAAAIAAIAAAAWAAAAAAAIAAIAAAAVAAAAAAAIAAIAAAAUAAAAAAAIAAIAAAATAAAAAAAIAAIAAAASAAAAAAAIAAIAAAARAAAAAAAIAAIAAAAQAAAAAAAIAAIAAAAPAAAAAAAIAAIAAAAOAAAAAAAIAAIAAAANAAAAAAAIAAIAAAAMAAAAAAAIAAIAAAALAAAAAAAIAAIAAAAKAAAAAAAIAAIAAAAJAAAAAAAIAAIAAAAGAAAAAAAIAAIAAAAHAAAAAAAIAAIAAAAIAAAAAAAIAAIAAAAFAAAAAAAIAAIAAAAEAAAAAAAIAAIAAAADAAAAAAAIAAIAAAACAAAAAAAIAAIAAAABAAAAAAAIAAIAAAABAA0AAAAIAAEAAAACAA0AAAAIAAEAAAADAA0AAAAIAAEAAAAEAA0AAAAGAAAAAAADAAwAAAAGAAAAAAACAAwAAAAIAAEAAAABAAwAAAAIAAEAAAABAAsAAAAIAAAAAAACAAsAAAAIAAAAAAAYAAYAAAAIAAAAAAAWAAYAAAAGAAAAAAAXAAYAAAAHAAAAAAAFAA4AAAAGAAAAAAAGAA4AAAAHAAAAAAAHAA4AAAAIAAAAAAAIAA4AAAAGAAAAAAAJAA4AAAAHAAAAAAAKAA4AAAAIAAAAAAALAA4AAAAGAAAAAAAMAA4AAAAHAAAAAAANAA4AAAAGAAAAAAAOAA4AAAAHAAAAAAAPAA4AAAAIAAAAAAAQAA4AAAAGAAAAAAARAA4AAAAHAAAAAAASAA4AAAAIAAAAAAATAA4AAAAGAAAAAAAUAA4AAAAHAAAAAAAVAA4AAAAIAAAAAAAWAA4AAAAGAAAAAAAXAA4AAAAHAAAAAAAYAA4AAAAIAAAAAAAZAAIAAAAGAAIAAAAZAAMAAAAGAAIAAAAZAAQAAAAGAAIAAAA=")
+tile_set = SubResource("TileSet_fjrip")
+
+[node name="player" parent="." unique_id=1845450365 instance=ExtResource("3_8w0pe")]
+position = Vector2(43, 157.33334)
+
+[node name="enemies" type="Node2D" parent="." unique_id=365736542]
+
+[node name="apples" type="Node2D" parent="." unique_id=2075130843]
+
+[node name="apple" parent="apples" unique_id=168685597 instance=ExtResource("4_7eb4w")]
+position = Vector2(104.66667, 139.66667)
+
+[node name="apple2" parent="apples" unique_id=2000785301 instance=ExtResource("4_7eb4w")]
+position = Vector2(264.33334, 94.66667)
+
+[node name="apple4" parent="apples" unique_id=1913827259 instance=ExtResource("4_7eb4w")]
+position = Vector2(199.33334, 114)
+
+[node name="flag" type="AnimatedSprite2D" parent="." unique_id=346055239]
+texture_filter = 1
+position = Vector2(388, 62.666668)
+sprite_frames = SubResource("SpriteFrames_14jow")
+autoplay = "default"
+frame = 5
+frame_progress = 0.13635588
+
+[node name="exit" type="Area2D" parent="." unique_id=930940040]
+position = Vector2(407.66666, 49)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="exit" unique_id=235632959]
+position = Vector2(27.166687, 13.5)
+shape = SubResource("RectangleShape2D_6sh32")
+metadata/_edit_group_ = true
+
+[node name="MovingPlatform" parent="." unique_id=472683545 instance=ExtResource("6_72x3h")]
+position = Vector2(99.333336, 161.33334)
+scale = Vector2(0.5, 0.5)
+
+[node name="MovingPlatform2" parent="." unique_id=1848273363 instance=ExtResource("6_72x3h")]
+position = Vector2(199.33334, 141)
+scale = Vector2(0.5, 0.5)
+
+[node name="MovingPlatform3" parent="." unique_id=490915777 instance=ExtResource("6_72x3h")]
+position = Vector2(264.33334, 115.666664)
+scale = Vector2(0.5, 0.5)
